@@ -1,0 +1,33 @@
+{
+  "isJobCompleted": true,
+  "verificationId": "9f47020e-290c-4736-aac3-d1713d895849",
+  "jobStartTime": "2026-12-12T16:44:45Z",
+  "jobFinishTime": "2026-12-12T16:44:52Z",
+  "compilationTime": "393",
+  "externalVerifications": {
+    "etherscan": {
+      "error": "Unable to locate ContractCode at 0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B"
+    },
+    "routescan": {
+      "verificationId": "672fdaa1-c3aa-585d-8d6f-b936bfee6c97",
+      "statusUrl": "https://api.routescan.io/v2/network/testnet/evm/11155111/etherscan/api?module=contract&action=checkverifystatus&chainid=11155111&guid=672fdaa1-c3aa-585d-8d6f-b936bfee6c97",
+      "explorerUrl": "https://routescan.io/address/0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B?chainid=11155111",
+      "contractApiUrl": "https://api.routescan.io/v2/network/testnet/evm/11155111/etherscan/api?module=contract&action=getabi&chainid=11155111&address=0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B"
+    },
+    "blockscout": {
+      "verificationId": "c53fb5cbecb5c45b87f7a7fbcf5fb1afbbf3f74b6b1d7a04",
+      "statusUrl": "https://eth-sepolia.blockscout.com/api?module=contract&action=checkverifystatus&chainid=11155111&guid=c53fb5cbecb5c45b87f7a7fbcf5fb1afbbf3f74b6b1d7a04",
+      "explorerUrl": "https://eth-sepolia.blockscout.com//address/0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B",
+      "contractApiUrl": "https://eth-sepolia.blockscout.com/api?module=contract&action=getabi&chainid=11155111&address=0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B"
+    }
+  },
+  "contract": {
+    "match": "exact_match",
+    "creationMatch": "exact_match",
+    "runtimeMatch": "exact_match",
+    "chainId": "11155111",
+    "address": "0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B",
+    "verifiedAt": "2026-12-12T16:44:52Z",
+    "matchId": "61857378"
+  }
+}

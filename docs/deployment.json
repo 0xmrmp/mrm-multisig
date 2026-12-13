@@ -1,0 +1,23 @@
+{
+  "chainId": 11155111,
+  "contract": "0xc53fb5cbecb5c45b87f7a7fbcf5fb1afbbf3f74b",
+  "transactionHash": "0xd3574c9c24cbd3b22330e01b6b1990a781305c0c5678f513783affea43177259",
+  "owners": [
+    "0xe0852aA643eD422E8dE4333947C109c3895e01Dd",
+    "0xcB823e47C51339f1Fa0bce7b0848a201FA92c763",
+    "0x5b8474bF398e9e50FdDF1E00A7BC96d6f09993e4"
+  ],
+  "threshold": 2,
+  "verification": "Sourcify exact_match for creation and runtime; Routescan Pass - Verified",
+  "runtimeBytecodeMatches": true,
+  "nodeEstimatedGas": 7001494,
+  "gasLimit": 8751868,
+  "explorer": "https://sepolia.etherscan.io/address/0xc53fb5cbecb5c45b87f7a7fbcf5fb1afbbf3f74b",
+  "postDeploymentChecks": "all owners, threshold, owner count, attribution and signed two-owner execution passed",
+  "sourceVerificationJob": "https://sourcify.dev/server/v2/verify/9f47020e-290c-4736-aac3-d1713d895849",
+  "verifiedExplorer": "https://routescan.io/address/0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B?chainid=11155111",
+  "sourceViewer": "https://repo.sourcify.dev/11155111/0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B",
+  "blockscoutViewer": "https://eth-sepolia.blockscout.com/address/0xc53fb5CBECb5c45b87f7a7FbcF5fb1AfBbF3f74B",
+  "etherscanVerification": "NOT confirmed; page access returned HTTP 403 to this environment",
+  "blockscoutSourceMatchesLocal": true
+}

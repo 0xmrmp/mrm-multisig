@@ -1,0 +1,11 @@
+test_default_only_simulates (test_deploy_helper.DeployHelperTests.test_default_only_simulates) ... ok
+test_explicit_gas_multiplier (test_deploy_helper.DeployHelperTests.test_explicit_gas_multiplier) ... ok
+test_reject_unsafe_gas_multiplier (test_deploy_helper.DeployHelperTests.test_reject_unsafe_gas_multiplier) ... ok
+test_unknown_option_never_runs_forge (test_deploy_helper.DeployHelperTests.test_unknown_option_never_runs_forge) ... ok
+test_verification_requires_key (test_deploy_helper.DeployHelperTests.test_verification_requires_key) ... ok
+test_wrong_chain_never_runs_forge (test_deploy_helper.DeployHelperTests.test_wrong_chain_never_runs_forge) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.022s
+
+OK

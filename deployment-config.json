@@ -1,0 +1,13 @@
+{
+  "chainId": 11155111,
+  "network": "sepolia",
+  "threshold": 2,
+  "owners": [
+    "0xe0852aA643eD422E8dE4333947C109c3895e01Dd",
+    "0xcB823e47C51339f1Fa0bce7b0848a201FA92c763",
+    "0x5b8474bF398e9e50FdDF1E00A7BC96d6f09993e4"
+  ],
+  "deployer": "0xe0852aA643eD422E8dE4333947C109c3895e01Dd",
+  "status": "deployed-sepolia-source-exact-match",
+  "contract": "0xc53fb5cbecb5c45b87f7a7fbcf5fb1afbbf3f74b"
+}

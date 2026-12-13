@@ -1,0 +1,50 @@
+Warning: optimizer settings and `viaIR` have been disabled for accurate coverage reports.
+If you encounter "stack too deep" errors, consider using `--ir-minimum` which enables `viaIR` with minimum optimization resolving most of the errors
+Compiling 4 files with Solc 0.8.19
+Solc 0.8.19 finished in 203.37ms
+Compiler run successful!
+Analysing contracts...
+Running tests...
+
+Ran 2 tests for test/Deploy.t.sol:DeployTest
+[PASS] testRejectMainnet() (gas: 2235648)
+[PASS] testSepoliaConfiguration() (gas: 3814888)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 6.32ms (3.03ms CPU time)
+
+Ran 21 tests for test/PortfolioMultisig.t.sol:PortfolioMultisigTest
+[PASS] testApprovalIsolation() (gas: 232126)
+[PASS] testConfiguration() (gas: 21794)
+[PASS] testDeposit() (gas: 17203)
+[PASS] testExecuteValueAndCalldataByRelayer() (gas: 303184)
+[PASS] testFalseReturningTokenIsNotInterpreted() (gas: 389820)
+[PASS] testFuzzApprovalModel(uint256) (runs: 512, μ: 1722205, ~: 1713991)
+[PASS] testFuzzNonOwnerCannotConfirm(address) (runs: 512, μ: 82424, ~: 82424)
+[PASS] testFuzzRevocation(uint8) (runs: 512, μ: 578103, ~: 402235)
+[PASS] testFuzzTransfer(uint96,uint256) (runs: 512, μ: 293579, ~: 294876)
+[PASS] testInsufficientBalanceRetry() (gas: 307547)
+[PASS] testInvalidConstructors() (gas: 284502)
+[PASS] testInvalidTargetsAndIds() (gas: 35781)
+[PASS] testNoReplayOrPostExecutionMutation() (gas: 280268)
+[PASS] testOwnerLimits() (gas: 3021922)
+[PASS] testReentrancyOtherTransaction() (gas: 725539)
+[PASS] testReentrancySameTransaction() (gas: 502784)
+[PASS] testRevoke() (gas: 151971)
+[PASS] testTargetFailureRollsBackAndOtherTransactionStillWorks() (gas: 466474)
+[PASS] testThresholdAndDuplicate() (gas: 202422)
+[PASS] testUnauthorized() (gas: 87595)
+[PASS] testWalletApprovalIsolation() (gas: 1738489)
+Suite result: ok. 21 passed; 0 failed; 0 skipped; finished in 5.74s (7.19s CPU time)
+
+Ran 2 test suites in 5.75s (5.75s CPU time): 23 tests passed, 0 failed, 0 skipped (23 total tests)
+
+╭------------------------------+-----------------+-----------------+-----------------+-----------------╮
+| File                         | % Lines         | % Statements    | % Branches      | % Funcs         |
++======================================================================================================+
+| script/Deploy.s.sol          | 100.00% (9/9)   | 100.00% (9/9)   | 100.00% (2/2)   | 100.00% (1/1)   |
+|------------------------------+-----------------+-----------------+-----------------+-----------------|
+| src/PortfolioMultisig.sol    | 100.00% (49/49) | 100.00% (59/59) | 100.00% (11/11) | 100.00% (11/11) |
+|------------------------------+-----------------+-----------------+-----------------+-----------------|
+| test/PortfolioMultisig.t.sol | 92.31% (12/13)  | 90.00% (9/10)   | 100.00% (1/1)   | 100.00% (5/5)   |
+|------------------------------+-----------------+-----------------+-----------------+-----------------|
+| Total                        | 98.59% (70/71)  | 98.72% (77/78)  | 100.00% (14/14) | 100.00% (17/17) |
+╰------------------------------+-----------------+-----------------+-----------------+-----------------╯

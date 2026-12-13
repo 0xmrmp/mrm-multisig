@@ -1,0 +1,36 @@
+Compiling 3 files with Solc 0.8.19
+Solc 0.8.19 finished in 943.23ms
+Compiler run successful!
+2026-12-12T16:36:35.031293Z  WARN evm::traces::external: etherscan config not found
+
+Ran 2 tests for test/Deploy.t.sol:DeployTest
+[PASS] testRejectMainnet() (gas: 1216136)
+[PASS] testSepoliaConfiguration() (gas: 2183471)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 66.60ms (700.02µs CPU time)
+
+Ran 21 tests for test/PortfolioMultisig.t.sol:PortfolioMultisigTest
+[PASS] testApprovalIsolation() (gas: 226228)
+[PASS] testConfiguration() (gas: 19030)
+[PASS] testDeposit() (gas: 16457)
+[PASS] testExecuteValueAndCalldataByRelayer() (gas: 295537)
+[PASS] testFalseReturningTokenIsNotInterpreted() (gas: 334834)
+[PASS] testFuzzApprovalModel(uint256) (runs: 512, μ: 1419717, ~: 1414619)
+[PASS] testFuzzNonOwnerCannotConfirm(address) (runs: 512, μ: 77289, ~: 77289)
+[PASS] testFuzzRevocation(uint8) (runs: 512, μ: 455973, ~: 278217)
+[PASS] testFuzzTransfer(uint96,uint256) (runs: 512, μ: 287310, ~: 288815)
+[PASS] testInsufficientBalanceRetry() (gas: 301722)
+[PASS] testInvalidConstructors() (gas: 275906)
+[PASS] testInvalidTargetsAndIds() (gas: 30794)
+[PASS] testNoReplayOrPostExecutionMutation() (gas: 273167)
+[PASS] testOwnerLimits() (gas: 2374947)
+[PASS] testReentrancyOtherTransaction() (gas: 605055)
+[PASS] testReentrancySameTransaction() (gas: 390726)
+[PASS] testRevoke() (gas: 143625)
+[PASS] testTargetFailureRollsBackAndOtherTransactionStillWorks() (gas: 452403)
+[PASS] testThresholdAndDuplicate() (gas: 197305)
+[PASS] testUnauthorized() (gas: 83275)
+[PASS] testWalletApprovalIsolation() (gas: 1124746)
+Suite result: ok. 21 passed; 0 failed; 0 skipped; finished in 2.63s (3.15s CPU time)
+
+Ran 2 test suites in 2.63s (2.69s CPU time): 23 tests passed, 0 failed, 0 skipped (23 total tests)
+2026-12-12T16:36:37.660897Z  WARN evm::traces: failed to flush signature cache err=failed to create file "/home/vordhosbn/.foundry/cache/signatures": Read-only file system (os error 30)

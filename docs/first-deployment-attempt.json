@@ -1,0 +1,6 @@
+{
+  "transactionHash": "0x06e82ae4a4a99c424fe5c7b0343c459804f2c6392e61ba2bf225f618c54c495b",
+  "status": "mined reverted; all supplied gas consumed; no contract code deployed",
+  "gasLimit": 1370548,
+  "nextStep": "Use node-side gas estimation; retain this failed attempt as evidence"
+}
